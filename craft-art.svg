@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360">
+<defs><linearGradient id="pot" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9a99a"/><stop offset="1" stop-color="#a96f68"/></linearGradient><linearGradient id="vase" x1="0" x2="1"><stop stop-color="#ead0bd"/><stop offset="1" stop-color="#c28d7d"/></linearGradient></defs>
+<ellipse cx="270" cy="322" rx="185" ry="19" fill="#b98e82" opacity=".16"/>
+<!-- vase --> <path d="M218 108 C220 140 194 153 184 191 C167 255 204 292 264 295 C326 298 358 264 340 204 C329 166 300 145 303 108Z" fill="url(#vase)" stroke="#a97770" stroke-width="3"/>
+<ellipse cx="260" cy="108" rx="43" ry="12" fill="#b98578"/><ellipse cx="260" cy="107" rx="33" ry="7" fill="#76514c"/>
+<path d="M194 209 Q260 230 333 205 M190 230 Q263 251 338 226" fill="none" stroke="#f4e2d5" stroke-width="5" opacity=".7"/>
+<path d="M211 264 Q260 278 315 260" fill="none" stroke="#a96f68" stroke-width="3" opacity=".55"/>
+<!-- leaves --> <path d="M340 198 Q374 107 425 72" fill="none" stroke="#7c8b70" stroke-width="5" stroke-linecap="round"/><path d="M374 130 Q330 90 339 60 Q381 69 374 130" fill="#9eaa8a"/><path d="M393 104 Q395 58 438 46 Q443 88 393 104" fill="#829779"/><path d="M356 166 Q310 137 316 108 Q354 111 356 166" fill="#aab394"/>
+<!-- flower --> <path d="M425 72 Q407 36 430 23 Q454 35 425 72" fill="#d88d9e"/><path d="M425 72 Q446 38 466 56 Q459 80 425 72" fill="#e6a8b2"/><path d="M425 72 Q390 65 400 40 Q423 39 425 72" fill="#e6a8b2"/><circle cx="425" cy="68" r="7" fill="#c38b5b"/>
+<!-- small spool and thread --> <ellipse cx="116" cy="263" rx="44" ry="13" fill="#c99b82"/><rect x="77" y="224" width="78" height="40" rx="8" fill="#e7c5ad"/><path d="M82 233 H151 M82 242 H151 M82 251 H151" stroke="#b47e70" stroke-width="3"/><ellipse cx="116" cy="224" rx="39" ry="10" fill="#f0d7c5" stroke="#c99b82" stroke-width="2"/>
+<!-- small woven mat --> <path d="M75 292 Q125 270 178 292 L163 316 Q117 303 62 317Z" fill="#d8b999"/><path d="M82 294 L74 313 M98 289 L91 312 M116 286 L111 310 M134 286 L132 311 M151 289 L153 314" stroke="#f4e3d2" stroke-width="3"/>
+<circle cx="430" cy="254" r="34" fill="#f3dfd9" opacity=".8"/><path d="M413 254 Q430 230 447 254 Q430 278 413 254Z" fill="#c58a91"/><path d="M430 232 V276 M411 254 H449" stroke="#f9eeea" stroke-width="2"/>
+</svg>

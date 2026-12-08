@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حِرفة | لوحة تحكم الإدارة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">ح</div>
+        <div><strong>حِرفة</strong><span>لوحة إدارة المنصة</span></div>
+      </div>
+      <div class="side-label">القائمة الرئيسية</div>
+      <nav class="nav-menu">
+        <button class="nav-link active" data-page="overview"><span class="nav-icon">⌂</span>الرئيسية</button>
+        <button class="nav-link" data-page="products"><span class="nav-icon">▧</span>المنتجات</button>
+        <button class="nav-link" data-page="artisans"><span class="nav-icon">♧</span>الحرفيون</button>
+        <button class="nav-link" data-page="orders"><span class="nav-icon">▤</span>الطلبات</button>
+        <button class="nav-link" data-page="subscriptions"><span class="nav-icon">◇</span>الاشتراكات</button>
+        <button class="nav-link" data-page="materials"><span class="nav-icon">✿</span>الخامات</button>
+        <button class="nav-link" data-page="reports"><span class="nav-icon">▥</span>التقارير</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">♡</div><b>محتاج مساعدة؟</b><p>فريق حِرفة موجود لمساعدتك.</p><button id="helpBtn">تواصل معنا</button></div>
+        <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span>الإعدادات</button>
+        <div class="admin-mini"><div class="avatar">ع</div><div><b>عمر مصطفى</b><span>مدير المنصة</span></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
+        <div class="breadcrumb">حِرفة <span>/</span> <b id="pageTitle">الرئيسية</b></div>
+        <div class="top-actions">
+          <label class="search-box"><span>⌕</span><input id="globalSearch" placeholder="ابحث عن منتج أو حرفي..." /></label>
+          <button class="icon-button" id="notificationBtn" aria-label="الإشعارات">♧<i></i></button>
+          <div class="top-avatar">ع</div>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="welcome-row">
+          <div><p class="eyebrow">الثلاثاء، ٨ ديسمبر ٢٠٢٦</p><h1 id="welcomeTitle">صباح الخير، عمر <span>✦</span></h1><p class="muted">إليك نظرة سريعة على أداء منصة حِرفة اليوم.</p></div>
+          <button class="primary-btn" id="addProductBtn">＋ إضافة منتج جديد</button>
+        </div>
+
+        <section class="hero-banner">
+          <div class="hero-copy"><span class="hero-tag">حكاية كل قطعة تبدأ من هنا</span><h2>نحتفي بأيادٍ تصنع<br>الجمال كل يوم.</h2><p>تابع الحرفيين والمنتجات والطلبات من مكان واحد، وساعد كل حرفة إنها توصل لناس أكتر.</p><button id="exploreBtn">استكشف المنصة <span>←</span></button></div>
+          <div class="hero-art"><img src="craft-art.svg" alt="رسم فني لقطعة فخار يدوية وزهور مجففة"></div>
+          <div class="hero-decoration"></div>
+        </section>
+
+        <div class="section-heading"><div><h2>نظرة عامة</h2><p>ملخص أداء المنصة خلال الشهر الحالي</p></div><button class="outline-btn" id="periodBtn">آخر ٣٠ يومًا⌄</button></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>إجمالي المبيعات</span><span class="stat-icon rose">↗</span></div><strong>٨٤,٥٠٠ <small>ج.م</small></strong><div class="stat-foot"><span class="positive">↑ ١٢.٨٪</span><span>مقارنة بالشهر الماضي</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>الطلبات الجديدة</span><span class="stat-icon sand">▤</span></div><strong>١٢٨</strong><div class="stat-foot"><span class="positive">↑ ٨.٢٪</span><span>مقارنة بالشهر الماضي</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>الحرفيون النشطون</span><span class="stat-icon sage">♧</span></div><strong>٣٦</strong><div class="stat-foot"><span class="positive">↑ ٤.٥٪</span><span>مقارنة بالشهر الماضي</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>اشتراكات فعّالة</span><span class="stat-icon lilac">◇</span></div><strong>٢٤</strong><div class="stat-foot"><span class="positive">↑ ٦.١٪</span><span>مقارنة بالشهر الماضي</span></div></article>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="panel sales-panel"><div class="panel-head"><div><h3>نمو المبيعات</h3><p>حركة المبيعات خلال آخر ٧ شهور</p></div><span class="chart-key"><i></i> المبيعات</span></div><div class="chart-wrap"><div class="y-labels"><span>٢٠ ألف</span><span>١٥ ألف</span><span>١٠ آلاف</span><span>٥ آلاف</span><span>٠</span></div><div class="chart"><div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 640 220" preserveAspectRatio="none" aria-label="رسم بياني للمبيعات"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d88d9e" stop-opacity=".28"/><stop offset="1" stop-color="#d88d9e" stop-opacity="0"/></linearGradient></defs><path class="area-path" d="M0 170 C45 160 55 135 100 145 S165 115 200 130 S265 75 300 100 S360 120 400 85 S465 95 500 65 S565 55 600 35 L640 20 L640 220 L0 220Z"/><path class="line-path" d="M0 170 C45 160 55 135 100 145 S165 115 200 130 S265 75 300 100 S360 120 400 85 S465 95 500 65 S565 55 600 35 L640 20"/></svg><div class="x-labels"><span>يونيو</span><span>يوليو</span><span>أغسطس</span><span>سبتمبر</span><span>أكتوبر</span><span>نوفمبر</span><span>ديسمبر</span></div></div></div></section>
+          <section class="panel activity-panel"><div class="panel-head"><div><h3>آخر النشاطات</h3><p>آخر ما حدث على المنصة</p></div><button class="text-btn" data-page="orders">عرض الكل</button></div><div class="activity-list"><div class="activity-item"><div class="activity-icon peach">＋</div><div><b>منتج جديد بانتظار المراجعة</b><span>فازة فخار يدوية · منذ ١٥ دقيقة</span></div><em class="dot-status"></em></div><div class="activity-item"><div class="activity-icon sage">✓</div><div><b>تم تأكيد طلب جديد</b><span>الطلب #HR-1048 · منذ ساعة</span></div></div><div class="activity-item"><div class="activity-icon lilac">♧</div><div><b>حرفي جديد انضم لحِرفة</b><span>منى أحمد · منذ ٣ ساعات</span></div></div><div class="activity-item"><div class="activity-icon sand">◇</div><div><b>اشتراك جديد</b><span>الباقة الاحترافية · أمس</span></div></div></div></section>
+        </div>
+
+        <div class="lower-grid">
+          <section class="panel table-panel"><div class="panel-head"><div><h3>أحدث الطلبات</h3><p>تابع الطلبات الواردة للمنصة</p></div><button class="text-btn" data-page="orders">كل الطلبات ←</button></div><div class="table-scroll"><table><thead><tr><th>رقم الطلب</th><th>العميل</th><th>التاريخ</th><th>القيمة</th><th>الحالة</th></tr></thead><tbody id="ordersTable"><tr><td>#HR-1048</td><td>سارة محمد</td><td>٨ ديسمبر</td><td>٨٥٠ ج.م</td><td><span class="status delivered">مكتمل</span></td></tr><tr><td>#HR-1047</td><td>مريم علي</td><td>٨ ديسمبر</td><td>١,٢٥٠ ج.م</td><td><span class="status pending">قيد التجهيز</span></td></tr><tr><td>#HR-1046</td><td>يوسف حسن</td><td>٧ ديسمبر</td><td>٤٥٠ ج.م</td><td><span class="status review">بانتظار التأكيد</span></td></tr></tbody></table></div></section>
+          <section class="panel approval-panel"><div class="panel-head"><div><h3>طلبات انضمام الحرفيين</h3><p>راجع طلبات الانضمام الجديدة</p></div><span class="count-badge">٣ جديدة</span></div><div class="artisan-row"><div class="artisan-avatar a1">م</div><div class="artisan-info"><b>منى أحمد</b><span>مشغولات يدوية · القاهرة</span></div><button class="review-btn" data-review="منى أحمد">مراجعة</button></div><div class="artisan-row"><div class="artisan-avatar a2">أ</div><div class="artisan-info"><b>أحمد سمير</b><span>نجارة فنية · الجيزة</span></div><button class="review-btn" data-review="أحمد سمير">مراجعة</button></div><div class="artisan-row"><div class="artisan-avatar a3">ن</div><div class="artisan-info"><b>ندى خالد</b><span>تطريز يدوي · الإسكندرية</span></div><button class="review-btn" data-review="ندى خالد">مراجعة</button></div></section>
+        </div>
+        <footer>© ٢٠٢٦ حِرفة — كل قطعة وراها حكاية <span>صُنع بحب في مصر ♡</span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-close" id="modalClose">×</button><div class="modal-icon">✿</div><h3 id="modalTitle">إضافة منتج جديد</h3><p id="modalText">النموذج ده تجريبي لعرض شكل لوحة التحكم.</p><label>اسم المنتج<input id="productName" placeholder="مثال: فازة فخار يدوية"></label><label>نوع الحرفة<select id="productType"><option>فخار وسيراميك</option><option>تطريز يدوي</option><option>نجارة</option><option>إكسسوارات</option><option>نسيج وسجاد</option></select></label><button class="primary-btn full" id="saveProduct">حفظ تجريبي</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
